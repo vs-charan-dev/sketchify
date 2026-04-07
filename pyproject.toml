@@ -1,0 +1,12 @@
+[project]
+name = "sketchify"
+version = "0.1.0"
+description = "Streamlit app for converting uploaded images into pencil sketches"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+	"streamlit",
+	"opencv-python",
+	"pillow",
+	"numpy",
+]
